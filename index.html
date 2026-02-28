@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/lmm-lumiveil-pro-pdp/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LumiVeil Pro™ Red Light Therapy LED Face Mask | Little Miss Mineral</title>
+    <meta name="description" content="The LumiVeil Pro™ delivers dual-wavelength red light (630-660nm) + near-infrared (830-850nm) therapy in a wireless, medical-grade silicone mask. Clinical wavelengths. $249. Free shipping." />
+    <meta property="og:title" content="LumiVeil Pro™ Red Light Therapy LED Face Mask" />
+    <meta property="og:description" content="Dual-wavelength red light + near-infrared therapy. Clinical wavelengths. $249." />
+    <meta property="og:image" content="https://cdn.shopify.com/s/files/1/0462/8591/4267/files/PDP_HERO_1.png?v=1772252527" />
+    <meta property="og:type" content="product" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Georgia&display=swap" rel="stylesheet">
+    <script async src="https://pixel.wetracked.io/orthocliner.myshopify.com/events.js"></script>
+    <script async src="https://pixel.wetracked.io/ppt.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+    (function() {
+      var urlParams = new URLSearchParams(window.location.search);
+      var wtClickId = urlParams.get('wt_click_id');
+      if (wtClickId) {
+        var decorateLinks = function() {
+          var links = document.querySelectorAll('a[href*="orthocliner.myshopify.com"]');
+          links.forEach(function(link) {
+            try {
+              var url = new URL(link.href);
+              if (!url.searchParams.has('wt_click_id')) {
+                url.searchParams.set('wt_click_id', wtClickId);
+                link.href = url.toString();
+              }
+            } catch(err) {}
+          });
+        };
+        document.addEventListener('DOMContentLoaded', decorateLinks);
+        new MutationObserver(decorateLinks).observe(document.body, { childList: true, subtree: true });
+      }
+    })();
+    </script>
+  </body>
+</html>
