@@ -205,6 +205,7 @@ export default function Index() {
         <section className="bg-rose-50 py-12">
           <div className="max-w-4xl mx-auto px-4">
             <h2 className="text-2xl font-bold text-center mb-8">What to Expect</h2>
+            <img src={C.PDP_BEFORE_AFTER} alt="Before and after results with LumiVeil Pro" className="w-full max-w-2xl mx-auto rounded-xl shadow-md mb-8" />
             <div className="space-y-8">
               {C.PDP_RESULTS.map((r, i) => (
                 <div key={i} className="bg-white rounded-xl p-6 shadow-sm">
@@ -216,6 +217,7 @@ export default function Index() {
                 </div>
               ))}
             </div>
+            <img src={C.PDP_RESULTS_TIMELINE} alt="LumiVeil Pro results timeline" className="w-full max-w-2xl mx-auto rounded-xl shadow-md mt-8" />
           </div>
         </section>
 

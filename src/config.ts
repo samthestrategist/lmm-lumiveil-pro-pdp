@@ -145,3 +145,7 @@ export const PDP_FINAL_CTA_BODY = "Every day without Dual-Wave Cell Renewal™ i
 
 // Disclaimer
 export const PDP_DISCLAIMER = "Individual results may vary. LumiVeil Pro™ is a cosmetic wellness device, not a medical device. These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease. Clinical study results referenced are from published peer-reviewed research using comparable wavelength protocols and may not reflect typical consumer results. Consult your dermatologist if you have photosensitivity or are using photosensitizing medications.";
+
+// Before/After & Results Timeline Images
+export const PDP_BEFORE_AFTER = "https://cdn.shopify.com/s/files/1/0462/8591/4267/files/PDP_BEFORE_AFTER.png?v=1772253160";
+export const PDP_RESULTS_TIMELINE = "https://cdn.shopify.com/s/files/1/0462/8591/4267/files/PDP_RESULTS_TIMELINE.png?v=1772253163";
